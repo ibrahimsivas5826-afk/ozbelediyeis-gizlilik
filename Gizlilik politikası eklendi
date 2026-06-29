@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Öz Belediye İş Sendikası - Gizlilik Politikası</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+            line-height: 1.6;
+            color: #333;
+        }
+        h1 { color: #1a237e; }
+        h2 { color: #283593; margin-top: 30px; }
+    </style>
+</head>
+<body>
+    <h1>Öz Belediye İş Sendikası - Gizlilik Politikası</h1>
+    <p><strong>Son güncelleme:</strong> 20 Haziran 2026</p>
+
+    <h2>1. Toplanan Bilgiler</h2>
+    <p>Uygulamamız, üyelerimizin aşağıdaki bilgilerini toplar:</p>
+    <ul>
+        <li>Ad ve soyad</li>
+        <li>Telefon numarası</li>
+        <li>E-posta adresi (opsiyonel)</li>
+        <li>Profil fotoğrafı (opsiyonel)</li>
+        <li>Cihaz bildirim token'ı (FCM)</li>
+    </ul>
+
+    <h2>2. Bilgilerin Kullanım Amacı</h2>
+    <p>Toplanan bilgiler yalnızca aşağıdaki amaçlar için kullanılır:</p>
+    <ul>
+        <li>Üye kimlik doğrulaması</li>
+        <li>Sendika duyurularının iletilmesi</li>
+        <li>Anket ve oylama süreçlerinin yönetimi</li>
+        <li>Anlaşmalı kuruluşlarla ilgili bilgilendirme</li>
+        <li>Uygulama içi bildirim gönderimi</li>
+    </ul>
+
+    <h2>3. Bilgi Paylaşımı</h2>
+    <p>Üyelerimizin kişisel bilgileri <strong>hiçbir üçüncü tarafla paylaşılmaz</strong>. Tüm veriler yalnızca sendika yönetimi tarafından görüntülenebilir.</p>
+
+    <h2>4. Veri Güvenliği</h2>
+    <p>Verileriniz, Google Firebase altyapısı kullanılarak güvenli bir şekilde saklanır. Firebase, endüstri standardı güvenlik önlemleri sağlar.</p>
+
+    <h2>5. Kullanıcı Hakları</h2>
+    <p>Üyelerimiz aşağıdaki haklara sahiptir:</p>
+    <ul>
+        <li>Kişisel verilerini görüntüleme ve düzeltme</li>
+        <li>Hesap silme talebinde bulunma</li>
+        <li>Bildirim tercihlerini yönetme</li>
+    </ul>
+
+    <h2>6. İletişim</h2>
+    <p>Sorularınız için: <a href="mailto:ibrahimsivas5826@gmail.com">ibrahimsivas5826@gmail.com</a></p>
+</body>
+</html>
